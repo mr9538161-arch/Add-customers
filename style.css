@@ -1,0 +1,195 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Cairo",sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    min-height:100vh;
+    padding:30px;
+}
+
+.container{
+    width:95%;
+    max-width:1200px;
+    margin:auto;
+    background:#fff;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+    animation:fadeIn .8s;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+    text-align:center;
+    color:#0d6efd;
+    margin-bottom:25px;
+    font-size:32px;
+}
+
+.search-box{
+    margin-bottom:20px;
+}
+
+.search-box input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#f1f3f5;
+    font-size:17px;
+    outline:none;
+    transition:.3s;
+}
+
+.search-box input:focus{
+    background:#fff;
+    box-shadow:0 0 12px #0d6efd55;
+}
+
+.form{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:18px;
+    margin-bottom:25px;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.input-group label{
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.input-group input{
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    outline:none;
+    transition:.3s;
+}
+
+.input-group input:focus{
+    border-color:#0d6efd;
+    box-shadow:0 0 10px #0d6efd44;
+}
+
+button{
+    border:none;
+    background:#0d6efd;
+    color:#fff;
+    border-radius:12px;
+    padding:14px;
+    cursor:pointer;
+    font-size:17px;
+    transition:.3s;
+    margin-top:28px;
+}
+
+button:hover{
+    background:#0b5ed7;
+    transform:scale(1.04);
+}
+
+.table-container{
+    overflow:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#0d6efd;
+    color:#fff;
+}
+
+th,
+td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+
+tbody tr{
+    transition:.3s;
+}
+
+tbody tr:hover{
+    background:#f5f7ff;
+}
+
+.edit-btn{
+    background:#ffc107;
+    color:#000;
+    padding:8px 14px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.delete-btn{
+    background:#dc3545;
+    color:#fff;
+    padding:8px 14px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.status{
+    color:#fff;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+.running{
+    background:#198754;
+}
+
+.late{
+    background:#dc3545;
+}
+
+.done{
+    background:#0d6efd;
+}
+
+@media(max-width:768px){
+
+h1{
+    font-size:25px;
+}
+
+button{
+    width:100%;
+}
+
+table{
+    font-size:13px;
+}
+
+th,
+td{
+    padding:10px;
+}
+
+}
